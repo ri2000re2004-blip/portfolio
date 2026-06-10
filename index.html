@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>三河 幸恵 | WEB Designer Portfolio</title>
+  <meta name="description" content="三河 幸恵のWEB Designer応募用ポートフォリオサイトです。About Me、Career、Skills、Works、Contactを掲載しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ヘッダー：各セクションへ移動するナビゲーションです -->
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="トップへ">
+      <span class="brand__mark">Y</span>
+      <span class="brand__text">Yukie Mikawa</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-controls="site-nav" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      <a href="#top">Top</a>
+      <a href="#about">About Me</a>
+      <a href="#career">Career</a>
+      <a href="#skills">Skills</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- トップ：メインビジュアルはドキュメント/portfolio/imagesから読み込みます -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero__image" src="images/portfolio-hero.png" alt="三河 幸恵のポートフォリオのメインビジュアル">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="eyebrow">WEB Designer Portfolio</p>
+        <h1 id="hero-title">三河 幸恵</h1>
+        <p class="hero__title-en">Yukie Mikawa</p>
+        <p class="hero__lead">相手に伝わりやすく、やわらかく整ったデザインを大切にするWEB Designerです。</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#works">Worksを見る</a>
+          <a class="button button--ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="About Meへ移動">Scroll</a>
+    </section>
+
+    <!-- About Me：自己紹介と強み -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <p class="eyebrow">About Me</p>
+        <h2>相手に伝わるデザインを。</h2>
+      </div>
+      <div class="about__grid">
+        <div class="profile-card">
+          <p class="profile-card__label">WEB Designer</p>
+          <h3>三河 幸恵</h3>
+          <p>企業の想いをユーザーへ分かりやすく届けるデザインを大切にしています。</p>
+        </div>
+        <div class="about__text">
+          <p>アパレル販売や損害保険、行政事務など、人と向き合う仕事を通して顧客視点を培ってきました。相手が本当に求めていることを考え、課題解決につながる提案を行ってきた経験は、WEBデザインにも活きています。企業とユーザーをつなぐ架け橋となれるよう、日々学びを深めています。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career：年ごとの経歴 -->
+    <section class="section career" id="career">
+      <div class="section__head">
+        <p class="eyebrow">Career</p>
+        <h2>Career</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline__item">
+          <time>1996</time>
+          <div>
+            <h3>アパレル販売</h3>
+            <p>接客を通して、お客様の希望をくみ取り提案する力を身につけました。</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>2009</time>
+          <div>
+            <h3>損害保険</h3>
+            <p>正確さと分かりやすい説明を意識し、安心感のある対応を心がけました。</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>2023</time>
+          <div>
+            <h3>埼玉県庁</h3>
+            <p>行政事務として、情報整理や関係者との調整を行いました。</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>2026</time>
+          <div>
+            <h3>WEBデザイン職業訓練校</h3>
+            <p>Illustrator、Photoshop、Figma、HTML/CSS、JavaScript、WordPressの基礎を学びました。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills：学んだスキルを見やすくカード化しています -->
+    <section class="section skills" id="skills">
+      <div class="section__head">
+        <p class="eyebrow">Skills</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-item"><span>01</span><h3>Illustrator</h3><p>名刺やバナーなど、印刷物・グラフィック制作の基礎を学びました。</p></article>
+        <article class="skill-item"><span>02</span><h3>Photoshop</h3><p>写真補正、切り抜き、バナー制作の基本操作を学びました。</p></article>
+        <article class="skill-item"><span>03</span><h3>Figma</h3><p>ワイヤーフレームやデザインカンプ作成の基礎を学びました。</p></article>
+        <article class="skill-item"><span>04</span><h3>HTML/CSS</h3><p>レスポンシブ対応を意識した静的ページ制作を学びました。</p></article>
+        <article class="skill-item"><span>05</span><h3>JavaScript基礎</h3><p>メニュー開閉やフィルター表示など、基本的な動きを実装できます。</p></article>
+        <article class="skill-item"><span>06</span><h3>WordPress基礎</h3><p>投稿や固定ページ、テーマの基本構成を学びました。</p></article>
+      </div>
+    </section>
+
+    <!-- Works：画像はドキュメント/portfolio/imagesフォルダから読み込みます -->
+    <section class="section works" id="works">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Works</p>
+          <h2>Works</h2>
+        </div>
+        <div class="filter" aria-label="作品カテゴリー">
+          <button class="filter__button is-active" type="button" data-filter="all">All</button>
+          <button class="filter__button" type="button" data-filter="graphic">Graphic</button>
+          <button class="filter__button" type="button" data-filter="web">Web</button>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-business-card-ehon.html" aria-label="名刺デザイン絵本専門店の詳細を見る">
+            <img src="images/business-card-ehon.jpg" alt="名刺デザイン絵本専門店">
+            <div class="work-card__body"><p class="work-card__type">Business Card</p><h3>名刺デザイン絵本専門店</h3><p>絵本専門店の世界観や温かみを表現した名刺デザイン。くまをモチーフにしストーリー性を意識。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-business-card-cafe.html" aria-label="名刺デザインカフェの詳細を見る">
+            <img src="images/business-card-cafe.jpg" alt="名刺デザインカフェ">
+            <div class="work-card__body"><p class="work-card__type">Business Card</p><h3>名刺デザインカフェ</h3><p>カフェの癒しの時間をイラストで表現し、視認性と親近感を高めました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-banner-sour.html" aria-label="ピンクグレープフルーツサワーバナーの詳細を見る">
+            <img src="images/banner-sour.jpg" alt="ピンクグレープフルーツサワーバナー">
+            <div class="work-card__body"><p class="work-card__type">Banner</p><h3>ピンクグレープフルーツサワーバナー</h3><p>20〜40代女性向けに、自宅でリラックスして飲みたくなる爽快感を表現。ピンクグレープフルーツを大きく配置し、商品の特徴が直感的に伝わる構成にしました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-banner-sakura.html" aria-label="青森さくらスポット紹介バナーの詳細を見る">
+            <img src="images/banner-sakura.jpg" alt="青森さくらスポット紹介バナー">
+            <div class="work-card__body"><p class="work-card__type">Banner</p><h3>青森さくらスポット紹介バナー</h3><p>春らしい華やかさと観光感を意識したバナー。ピンクを基調とした配色で季節感を演出。中央にタイトルを配置することで視認性を高めています。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-banner-okinawa.html" aria-label="女子旅 in 沖縄 バナーの詳細を見る">
+            <img src="images/banner-okinawa.jpg" alt="女子旅 in 沖縄 バナー">
+            <div class="work-card__body"><p class="work-card__type">Banner</p><h3>女子旅 in 沖縄 バナー</h3><p>沖縄の美しい海をメインビジュアルに使用し、旅行への期待感や開放感が伝わるデザインを目指しました。旅行の楽しさと明るさが伝わるよう、写真と色のバランスを重視しました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-banner-corporate.html" aria-label="ホームページ制作サービスバナーの詳細を見る">
+            <img src="images/banner-corporate.jpg" alt="ホームページ制作サービスバナー">
+            <div class="work-card__body"><p class="work-card__type">Banner</p><h3>ホームページ制作サービスバナー</h3><p>中小企業の経営者向けに、信頼感を与えるネイビーを基調に、サービス内容が一目で伝わるレイアウトを設計。実績数や無料見積りの訴求を強調し、問い合わせにつながる導線を意識しています。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="graphic">
+          <a class="work-card__link" href="work-banner-dogfood.html" aria-label="国産無添加ドッグフードバナーの詳細を見る">
+            <img src="images/banner-dogfood.jpg" alt="国産無添加ドッグフードバナー">
+            <div class="work-card__body"><p class="work-card__type">Banner</p><h3>国産無添加ドッグフードバナー</h3><p>30〜50代の飼い主をターゲットとし、国産・無添加という安心感と商品の魅力が伝わるよう自然な色味で制作。下部のアイコンで情報を整理し、視認性に重点をおきました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="web">
+          <a class="work-card__link" href="works-salon.html" aria-label="美容室サイトデザインカンプの詳細を見る">
+            <img src="images/web-salon.jpg" alt="美容室サイトデザインカンプ">
+            <div class="work-card__body"><p class="work-card__type">Website Design</p><h3>美容室サイトデザインカンプ</h3><p>店内の雰囲気が伝わる写真を大きく配置し、サロンの世界観を表現しました。ベージュとブラウンを基調に、落ち着きと上質感を感じられる配色を採用。予約ボタンを視認しやすい位置に配置し、ユーザーが迷わず行動できる導線設計にしました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+        <article class="work-card" data-category="web">
+          <a class="work-card__link" href="works-clinic.html" aria-label="小児科クリニックサイトデザインカンプの詳細を見る">
+            <img src="images/web-clinic.jpg" alt="小児科クリニックサイトデザインカンプ">
+            <div class="work-card__body"><p class="work-card__type">Website Design</p><h3>小児科クリニックサイトデザインカンプ</h3><p>子どもと保護者に安心感を与える、やわらかい配色と親しみやすい構成。予約導線も分かりやすく配置し、使いやすいサイト設計を目指しました。</p><span class="work-card__more">詳しく見る</span></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact：応募用ポートフォリオのため簡易フォームにしています -->
+    <section class="section contact" id="contact">
+      <div class="contact__inner">
+        <div class="section__head">
+          <p class="eyebrow">Contact</p>
+          <h2>Contact</h2>
+        </div>
+        <p class="contact__lead">ポートフォリオをご覧いただきありがとうございます。お問い合わせ内容を入力し、送信確認ボタンを押してください。</p>
+        <form class="contact-form" data-form>
+          <label><span>お名前</span><input type="text" name="name" autocomplete="name" required></label>
+          <label><span>メールアドレス</span><input type="email" name="email" autocomplete="email" required></label>
+          <label><span>お問い合わせ内容</span><textarea name="message" rows="5" required></textarea></label>
+          <button class="button button--primary" type="submit">送信内容を確認</button>
+          <p class="form-message" data-form-message aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2026 Yukie Mikawa Portfolio</small>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
